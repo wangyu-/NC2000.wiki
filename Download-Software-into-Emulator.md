@@ -20,3 +20,7 @@ create_dir XXXX <enter>    //create a folder inside emulator
 1. what is the "current folder"? open the resource manager insider the device, the "current folder" is the current folder you are in. 
 2. to use the download and create folder feature, the device's OS has to be already fully loaded.
 3. the download feature only support nc2600. doesn't work on nc2000
+
+### Save Change to Disk
+
+`save_flash` ：this command will save all the modifications of nor and nand into disk. By default the emulator doesn't write change back to disk.
