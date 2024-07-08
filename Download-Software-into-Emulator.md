@@ -1,4 +1,4 @@
-After emulator is running, it will listen at udp 9000 port. You can send command to this udp port, for using feature such as `download file into the emulator` `adjust speed in real-time`
+After emulator is running, it will listen at udp 9000 port. You can send command to this udp port, for using feature such as "download file into the emulator" and "adjust speed in real-time"
 
 suggested to use netcat for sending commands， for exmaple：
 ```
@@ -16,7 +16,7 @@ create_dir XXXX <enter>    //create a folder inside emulator
 
 `put 1.txt`: you can omit the last parameter of `put`, then the name will keep same.
 
-### Note:
+#### Note:
 1. what is the "current folder"? open the resource manager insider the device, the "current folder" is the current folder you are in. 
 2. to use the download and create folder feature, the device's OS has to be already fully loaded.
 3. the download feature only support nc2600. doesn't work on nc2000
