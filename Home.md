@@ -6,4 +6,6 @@ Welcome to the NC2000 wiki!
 
 [[Download Software into Emulator]]
 
+[[NC2600C Memory Mapping]]
+
 TODO
