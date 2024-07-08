@@ -4,4 +4,6 @@ Welcome to the NC2000 wiki!
 
 [[About Firmware]]
 
+[[Download Software into Emulator]]
+
 TODO
