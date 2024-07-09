@@ -8,6 +8,6 @@ Welcome to the NC2000 wiki!
 
 [[NC2600C Memory Mapping]]
 
-[[How is This Project Done?]]
+[[How is This Project Done]]
 
 TODO
