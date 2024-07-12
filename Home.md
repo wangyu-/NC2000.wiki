@@ -8,5 +8,6 @@ Welcome to the NC2000 wiki!
 
 [[NC2600C Memory Mapping]]
 
+[[PCB Layout]]
 
 TODO
