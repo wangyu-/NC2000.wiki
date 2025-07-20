@@ -10,4 +10,6 @@ Welcome to the NC2000 wiki!
 
 [[PCB Layout]]
 
-TODO
+
+[[模拟器命令]]
+
