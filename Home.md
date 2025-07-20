@@ -14,3 +14,5 @@ Welcome to the NC2000 wiki!
 
 [[模拟器命令]]
 
+[[相关项目]]
+
