@@ -12,6 +12,7 @@ Welcome to the NC2000 wiki!
 
 [[How to compile]]
 
+[[模拟器参数]]
 
 [[模拟器命令]]
 
