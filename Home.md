@@ -10,7 +10,7 @@ Welcome to the NC2000 wiki!
 
 [[PCB Layout]]
 
-[[how to compile]]
+[[How to compile]]
 
 
 [[模拟器命令]]
