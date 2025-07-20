@@ -1,0 +1,17 @@
+# Prerequest
+
+On windows you need to install msys2 with mingw,  then install cmake and SDL2 inside msys2.
+
+On Mac you need to install cmake and SDL2 with brew.
+
+On Linux you need to install cmake and SDL2 with apt or yum.
+
+
+# Compile
+```
+git clone https://github.com/wangyu-/NC2000.git
+cd NC2000
+git clone https://github.com/wangyu-/wqxdsp.git dsp
+cmake .
+make
+```
