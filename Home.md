@@ -1,6 +1,6 @@
 Welcome to the NC2000 wiki!
 
-[[Key Map]]
+[[Key Mapping]]
 
 [[Download Software into Emulator]]
 
