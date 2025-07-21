@@ -10,6 +10,8 @@ Welcome to the NC2000 wiki!
 
 [[How to compile]]
 
+[[按键映射]]
+
 [[模拟器参数]]
 
 [[模拟器命令]]
