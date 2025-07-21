@@ -2,6 +2,8 @@
 
 `on/off` ： `F12`
 
+`sound` `report-time` : `;` `'`
+ 
 `Help` `中英数/ChineseEnglishDigitSwitcher` `InputMethod` ： `[ ] \`
 
 `Quit` ： `ESC`
