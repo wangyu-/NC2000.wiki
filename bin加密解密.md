@@ -1,4 +1,4 @@
-### bin 解密
+### 解密
 
 如果你下载的bin是加密格式的(大部分bin都是如此)，可以用这个工具解密：[NC加解密2.0](https://github.com/user-attachments/files/21984442/NC.2.0.exe.zip)(MacOS和Linux可以用wine）
 
