@@ -23,3 +23,5 @@ Welcome to the NC2000 wiki!
 [[相关项目]]
 
 [[文曲星QQ群]]
+
+[[bin加密解密]]
