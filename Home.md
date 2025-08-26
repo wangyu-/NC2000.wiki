@@ -10,6 +10,8 @@ Welcome to the NC2000 wiki!
 
 [[How to compile]]
 
+[[Screenshots]]
+
 [[概述]]
 
 [[模拟器键位]]
