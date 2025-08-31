@@ -33,6 +33,6 @@ mv example.bin.out example_d.bin
 
 ### 加密
 
-也是同一个工具，按UI自己摸索一下
+此工具也可以加密，按UI自己摸索一下。
 
 
