@@ -12,6 +12,13 @@
 
 要手动去掉前48个字节，后缀名改回bin，再传到wqx。
 
+##### 去掉前48字节
+
+Linux/Macos或者Windows WSL/Cygwin/Msys上可以用:
+```
+dd if=input.tmp of=output.bin bs=1 skip=48
+```
+
 
 ### 加密
 
