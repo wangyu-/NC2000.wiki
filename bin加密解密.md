@@ -1,4 +1,22 @@
-## 方法1 nc加密解密.exe （需要windows系统或wine)
+## 方法1 wqx_bin_encrypt (需要python)
+
+### 解密
+clone(或下载)这个repo：
+```
+git clone https://github.com/fwindpeak/wqx_bin_encrypt
+cd wqx_bin_encrypt
+```
+
+比如你要解密`example.bin`运行：
+```
+python tbin.py example.bin
+mv example.bin.out example_d.bin
+```
+
+生成`example_d.bin`可以直接用模拟器的put功能传到文曲星
+
+
+## 方法2 nc加密解密.exe （需要windows系统或wine)
 
 ### 解密
 
@@ -17,19 +35,4 @@
 
 也是同一个工具，按UI自己摸索一下
 
-## 方法2 wqx_bin_encrypt (需要python)
-
-clone(或下载)这个 repo：
-```
-https://github.com/fwindpeak/wqx_bin_encrypt
-cd wqx_bin_encrypt
-```
-
-比如你要解密`example.bin`运行：
-```
-python tbin.py example.bin
-mv example.bin.out example_d.bin
-```
-
-生成`example_d.bin`可以直接用模拟器的put功能传到文曲星
 
