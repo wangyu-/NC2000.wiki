@@ -25,4 +25,4 @@ https://github.com/banxian/GGVPacker
 
 https://github.com/fwindpeak/wqx_bin_encrypt
 
-但是据我测试都不太稳，容易遇到解密不了的情况；wqx_bin_encrypt貌似还有解密错了的情况
+但是据我测试都不太稳，容易遇到解密不了的情况；其中wqx_bin_encrypt貌似还有解密结果不对的情况
