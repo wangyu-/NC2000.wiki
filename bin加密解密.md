@@ -12,7 +12,7 @@
 
 要手动去掉前48个字节，后缀名改回bin，再传到wqx。
 
-##### 去掉前48字节
+##### 去掉前48字节的命令
 
 Linux/Macos或者Windows WSL/Cygwin/Msys上可以用:
 ```
