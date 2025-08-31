@@ -17,12 +17,3 @@
 
 此工具也可以加密，按UI自己摸索一下。
 
-### 其他方法
-
-还有两个工具可以实现加密解密：
-
-https://github.com/banxian/GGVPacker
-
-https://github.com/fwindpeak/wqx_bin_encrypt
-
-但是据我测试都不太稳，容易遇到解密不了的情况；其中wqx_bin_encrypt貌似还有解密结果不对的情况
