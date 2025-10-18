@@ -16,7 +16,7 @@ cmake .
 make
 ```
 
-# To Compile with udp server support
+# (Optional) Compile with udp server enabled
 
 replace `cmake .` with `cmake -DENABLE_UDP_SERVER=1`
 
