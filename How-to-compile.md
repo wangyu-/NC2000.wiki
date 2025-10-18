@@ -15,3 +15,7 @@ git clone https://github.com/wangyu-/wqxdsp.git dsp
 cmake .
 make
 ```
+
+# To Compile with udp server supported
+
+replace `cmake .` with `cmake -DENABLE_UDP_SERVER=1`
