@@ -20,4 +20,6 @@ make
 
 In above steps, replace `cmake .` with `cmake -DENABLE_UDP_SERVER=1 .`
 
-(in this way the compile binary will listen on udp port 9000 and accept commands)
+In this way the compile binary will listen on udp port 9000 and accept commands.
+
+If it doesn't work remove cmake cache with `rm CMakeCache.txt` and try again.
