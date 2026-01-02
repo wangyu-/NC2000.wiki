@@ -1,8 +1,8 @@
 # Prerequest
 
-This project use cmake as build system, with following dependencies:
-1. SDL2
-2. libserialport
+This project use `cmake` as build system, with following dependencies:
+1. `SDL2`
+2. `libserialport`
 
 On windows you need to install `msys2 with mingw`, then install `cmake` and `SDL2` and `libserialport` inside msys2. (later you need to run cmake inside msys2)
 
