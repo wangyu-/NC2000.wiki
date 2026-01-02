@@ -1,10 +1,15 @@
 # Prerequest
 
-On windows you need to install msys2 with mingw, then install cmake and SDL2 inside msys2. (later you need to run cmake inside msys2)
+This project use cmake as build system, with following dependencies:
+1. SDL2
+2. libserialport
 
-On Mac you need to install cmake and SDL2 with brew.
+On windows you need to install `msys2 with mingw`, then install `cmake` and `SDL2` and `libserialport` inside msys2. (later you need to run cmake inside msys2)
 
-On Linux you need to install cmake and SDL2 with apt or yum.
+
+On Mac you need to install `cmake` and `SDL2` and `libserialport` with brew.
+
+On Linux you need to install `cmake` and `SDL2` and `libserialport` with apt or yum. (make sure install the dev version)
 
 
 # Compile
