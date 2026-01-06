@@ -11,7 +11,7 @@ On Mac you need to install `cmake` and `SDL2` and `libserialport` with brew.
 
 On Linux you need to install `cmake` and `SDL2` and `libserialport` with apt or yum. (make sure install the dev version)
 
-(you might also need to install `pkg-config` so that cmake can search for dependencies.
+(you might also need to install `pkg-config` so that cmake can search for dependencies)
 
 
 # Compile
