@@ -27,6 +27,8 @@ In this way the compile binary will listen on udp port 9000 and accept commands.
 
 (If it doesn't work, remove cmake cache with `rm CMakeCache.txt` and try again.)
 
+This feature is disabled in the releases binaries, since it is causing anti-virus mis-report.
+
 # (Optional) Compile with serial port support
 
 In addition, 2 more dependencies are needed:
@@ -36,3 +38,5 @@ In addition, 2 more dependencies are needed:
 In above steps, replace `cmake .` with `cmake -DENABLE_SERIAL_PORT=1 .`
 
 (If it doesn't work, remove cmake cache with `rm CMakeCache.txt` and try again.)
+
+this feature is enabled in the releases binaries.
