@@ -39,4 +39,4 @@ In above steps, replace `cmake .` with `cmake -DENABLE_SERIAL_PORT=1 .`
 
 (If it doesn't work, remove cmake cache with `rm CMakeCache.txt` and try again.)
 
-this feature is enabled in the releases binaries.
+This feature is enabled in the releases binaries.
