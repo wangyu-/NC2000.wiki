@@ -25,7 +25,7 @@ In above steps, replace `cmake .` with `cmake -DENABLE_UDP_SERVER=1 .`
 
 In this way the compile binary will listen on udp port 9000 and accept commands.
 
-If it doesn't work, remove cmake cache with `rm CMakeCache.txt` and try again.
+(If it doesn't work, remove cmake cache with `rm CMakeCache.txt` and try again.)
 
 # (Optional) Compile with serial port support
 
@@ -34,3 +34,5 @@ In addition, 2 more dependencies are needed:
 * pkg-config (for cmake to find libserialport)
 
 In above steps, replace `cmake .` with `cmake -DENABLE_SERIAL_PORT=1 .`
+
+(If it doesn't work, remove cmake cache with `rm CMakeCache.txt` and try again.)
