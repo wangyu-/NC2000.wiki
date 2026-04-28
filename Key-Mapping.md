@@ -1,13 +1,28 @@
-`英汉/Dictionary` `名片/NameCard` `计算/Calculate` `行程/Schedule` `时间/Date` `游戏/Game` `网络/Downloads` ：`F5~F11`
+### Default Key
+```
+英汉/dictionary 名片/nameCard 计算/calculate 行程/schedule 测验/exam 时间/date 网络/downloads ：F5~F11
+on/off ： F12       
 
-`on/off` ： `F12`
+发音/sound 报时/report-time：; '
+求助/help 中英数/cn-en-number 输入法/input-method ： [ ] \
+红外/infra-red：Alt
 
-`sound` `report-time` : `;` `'`
- 
-`Help` `中英数/ChineseEnglishDigitSwitcher` `InputMethod` ： `[ ] \`
+跳出/exit ： ESC
+翻页上/page-up 翻页下/page-donw ： , ?
+```
 
-`Quit` ： `ESC`
+```
+复位/reset：ctrl+shift+F12  (or use 'cold_reset' command in console)
+```
+* `TAB`--->fastforwad
+* <code>\`</code> （the key to the left of`1`，to the up of`TAB`）---->enter the build-in console of emulator
+* SHIFT + <code>\`</code> switch between another keyboard layout
 
-`PageUp` `PageDown` ： `, ?`
+### The 2nd keyborad layout
 
-Other keys are following intuition, which usually have corresponding same-name key on the computer keyboard.
+See picture：
+<img alt="image" src="https://github.com/user-attachments/assets/68c19c54-dab0-49ac-b717-02de5c195461" />
+
+`发音/sound` `报时/report-time` become: `-` `+`
+
+Other keys stay the same.
