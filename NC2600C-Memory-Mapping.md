@@ -1,5 +1,5 @@
 ```
-00:4000----->file  4000   (data:60ea 4fc0)
+00:4000----->file  4000   (data:60ea 4fc0)  ('file 4000' means the offset in nor's rom file is 4000)
 00:8000----->file  0000   (data:60ea 369d)
 
 01:4000----->file  c000
