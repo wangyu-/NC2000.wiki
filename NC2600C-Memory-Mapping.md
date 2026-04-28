@@ -14,9 +14,10 @@
 
 0a:4000-----> ????  (data: 9f17 0000)
 
-*:2000 ----> ram  (data: 20e3 2420)       ramb=1  ---> 00000200 (different from ramb=0 for sure)
+*:2000 ----> ram  (data: 20e3 2420) if ramb=0
+             ram  (data: 0000 0200) if ramb=1
 
-*:c000 ----->bbs=1 ram   (data: 6000 ba80)          
+*:c000   if  bbs=1 ---->ram  (data: 6000 ba80)          
              bbs=0 ---->file 4000  [00:4000]   
              bbs=2 ---->file 0000  [00:8000]
              bbs=3 ---->file 2000  [00:a000]
@@ -30,5 +31,5 @@
              bbs=b ---->file 12000 [02:a000]     
              bbs=c ---->file1c0000 [03:4000] 
              bbs=d---->1e0000 [03:6000]
-*:e000 -----> file 6000     (data: 0000 0000 0000 4ce3)
+*:e000 -----> file 6000  (data: 0000 0000 0000 4ce3)
 ```
