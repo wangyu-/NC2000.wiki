@@ -2,7 +2,7 @@
 
 This project use `cmake` as build system, with `SDL` as dependency.
 
-On windows you need to install `msys2 with mingw`, then install `cmake` and `SDL2` inside msys2. (later you need to run cmake inside msys2)
+On windows you need to install `msys2 with mingw`, then install `cmake` and `SDL2` inside `msys2`. (later you need to run `cmake` inside `msys2`)
 
 
 On Mac you need to install `cmake` and `SDL2` with brew.
