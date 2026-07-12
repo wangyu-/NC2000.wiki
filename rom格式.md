@@ -5,7 +5,7 @@
 2. nand (nand flash, 比如`nc2000.nand0` `nc2000.nand`)
 3. rom  (掩膜rom， 比如`nc1020.rom`)
 
-nc1020的存储是nor+rom, nc2000的存储是nor+nand.
+nc1020的存储是`nc1020.nor`+`nc1020.rom`, nc2000的存储是`nc2000.nor`+`nc2000.nand0`+`nc2000.nand`.
 
 ## 本项目rom文件的格式
 所有文件的格式都不是我发明的，他们的内容严格对应存储上的物理顺序。
