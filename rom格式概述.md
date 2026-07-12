@@ -39,7 +39,7 @@ wqx2kutil的dump为单独一个文件,内容为`软件自定义header`+`nor`+`na
 
 SAILOR-HB的nc1020修复工具的格式。这个格式可能是单一的`.CORE`，也可能是`xx_bios.CORE`和`xx.CORE`（格式带自解释的header，所以可以合并）。dump跳过了中间的几页用户数据部分。另外，作者给nor按每512字节增加了校验码(这个校验码纯粹是修复工具自己用的，而不是硬件上dump出来的)。 跟其他格式差异非常大，难以用简单几句话解释清楚。
 
-wqxdoctor的格式我不确定。
+xuhonghai的wqxdoctor，跟wqxfixer不是同一个软件。格式我不确定。
 
 ## nand格式
 
