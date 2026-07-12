@@ -1,0 +1,57 @@
+SAILOR-HB的nc1020修复工具的nor格式，到本项目格式比较麻烦，下面是我写的程序。（很久以前写的代码，不确定是不是可以原封不动得用。仅供参考思路）
+
+36_combined.core是把36_bios.core和36.core合并到一起的文件。
+
+
+```
+#include <stdio.h>
+#include <stdlib.h>
+#include <string>
+#include <cassert>
+using namespace std;
+char temp_buff[1024*1024];
+char nor_buff[1024*1024];
+char output_buff[1024*1024];
+string target="36_combined.core";
+string output="36.nor";
+int output_size=512*1024;
+int main(int argc, char * argv[]){
+    assert(argc==3);
+    target=argv[1];
+    output=argv[2];
+	FILE* file = fopen(target.c_str(), "rb");
+	if(file==0){
+		printf("nor file [%s] not exist!\n",target.c_str());
+		exit(-1);
+	}
+    fseek(file, 0, SEEK_END);
+    int fsize = ftell(file);
+    fseek(file, 0, SEEK_SET);
+    int sz=fread(temp_buff, 1, fsize, file);
+    assert(sz%264==0);
+    int cnt=0;
+    fprintf(stderr,"<<sz=%d>>\n",sz);
+    for(int i=0;i<sz;i++){
+        if(i%264>=7 && i%264<263){
+            nor_buff[cnt++]=temp_buff[i];
+        }
+        //if(cnt>=32768)break;
+    }
+    assert(cnt%256==0);
+    fprintf(stderr,"<<cnt=%d>>\n",cnt);
+    memset(output_buff,0xff,output_size);
+    memcpy(output_buff+16*1024,nor_buff,16*1024);
+    memcpy(output_buff,nor_buff+16*1024,16*1024);
+    for(int i=1;i<=3;i++){
+        int off_in=32*1024*i;
+        int off_out=32*1024*i;
+        memcpy(output_buff+off_out, nor_buff+off_in+16*1024,16*1024); 
+        memcpy(output_buff+off_out+16*1024, nor_buff+off_in,16*1024); 
+    }
+    memcpy(output_buff+0xf*32*1024, nor_buff+4*32*1024,16*1024); 
+	FILE* file2 = fopen(output.c_str(), "wb");
+    fwrite(output_buff,1,output_size,file2);
+    fclose(file2);
+    return 0;
+}
+```
