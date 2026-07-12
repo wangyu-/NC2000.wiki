@@ -55,3 +55,4 @@ int main(int argc, char * argv[]){
     return 0;
 }
 ```
+(本质上是把36.core和36_bios.core一点点拼接到对应位置。 此外在模拟器櫖一需要格式化一次，来重做缺失的用户区数据)
