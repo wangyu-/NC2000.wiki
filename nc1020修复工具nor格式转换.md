@@ -3,9 +3,10 @@ SAILOR-HB的nc1020修复工具的nor格式，到本项目格式比较麻烦，�
 43.core是把`NC1020_BIOS.CORE`+`4.3内核.CORE`合并到一起的文件，大小为152064。
 
 ```
+原始文件：
 af65501d11fdce51815d5fcfdf97dc54  4.3内核.CORE
 e34b87bb7e997e1122309e4ba2af4b3d  NC1020_BIOS.CORE
-
+合并后：
 bef8baa92c1853c3658e78a8ce903ba4  43.core
 ```
 
@@ -62,8 +63,8 @@ int main(int argc, char * argv[]){
 }
 ```
 
-生成的文件：
 ```
+生成的文件：
 1bbc6ca48c2ea160028e7939667e5f6a  43.nor
 ```
 (本质上是把`NC1020_BIOS.CORE`和`4.3内核.CORE`一点点拼接到对应位置。 此外在模拟器需要格式化一次，来重做缺失的用户区数据)
