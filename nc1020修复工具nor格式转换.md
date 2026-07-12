@@ -61,4 +61,8 @@ int main(int argc, char * argv[]){
     return 0;
 }
 ```
+
+```
+1bbc6ca48c2ea160028e7939667e5f6a  43.nor
+```
 (本质上是把`NC1020_BIOS.CORE`和`4.3内核.CORE`一点点拼接到对应位置。 此外在模拟器需要格式化一次，来重做缺失的用户区数据)
