@@ -58,7 +58,7 @@ wqx2kutil dump的nand带nand0。 顺序也跟本项目的nand0+nand一样。但�
 
 # 格式转换
 
-其中来自真机dump的rom(nor/nand/rom)有转换价值。 ggv模拟器的rom没有转换价值，因为官方模拟器rom有hack，跟真机不一样，在真机(包括模拟真机的模拟器)上反而运行不了。
+其中来自真机dump的rom(nor/nand/rom)有转换价值。 ggv模拟器的rom没有转换价值，因为官方模拟器rom有hack，跟真机不一样，在真机(包括模拟真机的模拟器)上反而运行不正常。
 
 ## nor格式
 大部分nor格式，只要按我前面说的区别，调整一下顺序，就可以转为本项目的格式了。
