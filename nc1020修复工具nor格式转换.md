@@ -1,6 +1,6 @@
 SAILOR-HB的nc1020修复工具的nor格式，到本项目格式比较麻烦，下面是我写的程序。（很久以前写的代码，不确定是不是可以原封不动得用。仅供参考思路）
 
-36.core是把bios+`内核`合并到一起的文件，大小为152064。
+43_combined.core是把`NC1020_BIOS.CORE`+`4.3内核.CORE`合并到一起的文件，大小为152064。
 
 ```
 #include <stdio.h>
@@ -11,8 +11,8 @@ using namespace std;
 char temp_buff[1024*1024];
 char nor_buff[1024*1024];
 char output_buff[1024*1024];
-string target="36.core";
-string output="36.nor";
+string target="43.core";
+string output="43.nor";
 int output_size=512*1024;
 int main(int argc, char * argv[]){
     assert(argc==3);
@@ -54,4 +54,4 @@ int main(int argc, char * argv[]){
     return 0;
 }
 ```
-(本质上是把36.core和36_bios.core一点点拼接到对应位置。 此外在模拟器櫖一需要格式化一次，来重做缺失的用户区数据)
+(本质上是把NC1020_BIOS.CORE和4.3内核.CORE一点点拼接到对应位置。 此外在模拟器需要格式化一次，来重做缺失的用户区数据)
