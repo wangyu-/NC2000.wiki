@@ -53,6 +53,9 @@ wqx2kutil dump的nand带nand0。 顺序也跟本项目的nand0+nand一样。但�
 
 网上能找到的几乎所有nc1020 rom格式都是24MB，这是从ggv官方nc1020模拟器里提取的。 而NC1020的rom在物理上只有12MB。 之所以GGV的是24MB的格式，是因为GGV写模拟器人偷懒，没有搞清楚rom间的映射关系，索性把所有spdc1016 rom地址空间的内容都保存到了文件。这24MB中有重复的内容，还有没用的垃圾内容。
 
+## wqxdoctor
+
+wqxdoctor的格式我不确定。
 
 # 格式转换
 
