@@ -1,7 +1,6 @@
 SAILOR-HB的nc1020修复工具的nor格式，到本项目格式比较麻烦，下面是我写的程序。（很久以前写的代码，不确定是不是可以原封不动得用。仅供参考思路）
 
-36_combined.core是把36_bios.core和36.core合并到一起的文件。
-
+36.core是把bios+`内核`合并到一起的文件，大小为152064。
 
 ```
 #include <stdio.h>
@@ -12,7 +11,7 @@ using namespace std;
 char temp_buff[1024*1024];
 char nor_buff[1024*1024];
 char output_buff[1024*1024];
-string target="36_combined.core";
+string target="36.core";
 string output="36.nor";
 int output_size=512*1024;
 int main(int argc, char * argv[]){
