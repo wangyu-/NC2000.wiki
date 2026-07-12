@@ -41,7 +41,9 @@ SAILOR-HB的nc1020修复工具的格式。这个格式可能是单一的`.core`�
 
 ## nand格式
 
-ggv官方模拟器/lee nc3000模拟器/wqxfixer跟本项目的nand格式是一样的。 不过不带`.nand0`,`.nand0`对应的内容是写死在模拟器里的。
+ggv官方模拟器/lee nc3000模拟器跟本项目的nand格式是一样的。 不过不带`.nand0`,`.nand0`对应的内容是写死在模拟器里的。
+
+wqxfixer(立天wqx修复器)的nand格式，跟本项目的nand格式是一样的，也不带`.nand0`。
 
 wqx2kutil dump的nand带nand0。 顺序也跟本项目的nand0+nand一样。但是wqx2kutil dump的nand不带每页的16byte校验区，所以跟本项目不通用。 (16个字节虽然是校验区，但是文曲星的固件也会对他们进行读写。 缺了这些16byte，就无法正常模拟) 
 
