@@ -59,7 +59,7 @@ wqx2kutil dump的nand带nand0。 顺序也跟本项目的nand0+nand一样。但�
 ### nor格式
 前面说的大部分格式，只要按我前面说的区别，调整一下顺序，就可以转为本项目的格式了。
 
-SAILOR-HB的nc1020修复工具的格式，转换起来比较麻烦，可以参考我写的程序 [[nc1020修复工具nor格式转换]]
+SAILOR-HB的nc1020修复工具的格式，转换起来比较麻烦，可以参考我写的[转换程序](https://github.com/wangyu-/NC2000/wiki/nc1020%E4%BF%AE%E5%A4%8D%E5%B7%A5%E5%85%B7nor%E6%A0%BC%E5%BC%8F%E8%BD%AC%E6%8D%A2) 
 
 ### nand格式
 
