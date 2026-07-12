@@ -4,8 +4,8 @@ SAILOR-HB的nc1020修复工具的nor格式，到本项目格式比较麻烦，�
 
 ```
 原始文件：
-af65501d11fdce51815d5fcfdf97dc54  4.3内核.CORE
-e34b87bb7e997e1122309e4ba2af4b3d  NC1020_BIOS.CORE
+e34b87bb7e997e1122309e4ba2af4b3d  NC1020_BIOS.CORE        33792字节
+af65501d11fdce51815d5fcfdf97dc54  4.3内核.CORE            118272字节
 合并后：
 bef8baa92c1853c3658e78a8ce903ba4  43.core
 ```
