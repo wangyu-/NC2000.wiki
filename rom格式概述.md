@@ -44,7 +44,7 @@ xuhonghai的wqxdoctor，跟wqxfixer不是同一个软件。格式我不确定。
 
 ## nand格式
 
-ggv官方模拟器/lee的nc3000模拟器跟本项目的nand格式是一样的，不过不带`.nand0`。`.nand0`对应的内容是写死在模拟器里的。
+ggv官方模拟器跟本项目的nand格式是一样的，不过不带`.nand0`。`.nand0`对应的内容是写死在模拟器里的。
 
 wqxfixer(立天wqx修复器)的nand格式，跟本项目的nand格式是一样的，也不带`.nand0`。
 
