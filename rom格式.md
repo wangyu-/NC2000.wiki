@@ -20,7 +20,7 @@ nc1020的存储是nor+rom, nc2000的存储是nor+nand.
 ### nand的格式
 nand的格式本质上也是一样。唯一区别是模拟器把nand的dump拆成了`.nand0`和`.nand`。 
 
-wqx的nand为每页512+16=528个字节，其中16个字节为校验码。其中0~32kb(如果算上校验码为33792byte)为本项目的`.nand0`,其余为`.nand`
+wqx的nand为每页512+16=528个字节，其中16个字节为校验区。其中0~32kb(如果算上校验区为33792byte)为本项目的`.nand0`,其余为`.nand`
 
 这是因为不论是ggv官方模拟器、还是lee的模拟器、还是Nc2kUtil dump出的rom格式，都是不带nand从0~32kb这一段的。所以为了保持一定兼容性，nand0被单独拿了出来。
 实际上模拟器读取的时候，就是把nand0和nand连接起来，然后作为一个整体来处理。
@@ -43,7 +43,7 @@ SAILOR-HB的nc1020修复工具的格式。这个格式并没有dump完整的512k
 
 ggv官方模拟器/lee模拟器/wqxdoctor跟本项目的nand格式是一样的。 不过不带`.nand0`,`.nand0`对应的内容是写死在模拟器里的。
 
-wqx2kutil dump的nand带nand0。 顺序也跟本项目的nand0+nand一样。但是wqx2kutil dump的nand不带每页的16byte校验码，所以跟本项目不通用。 (16个字节虽然是校验码，但是文曲星的固件也会对他们进行读写。 缺了这些16byte，就无法正常模拟) （我不知道怎么从512字节的数据恢复出16byte的校验码，也不知道是否可行）
+wqx2kutil dump的nand带nand0。 顺序也跟本项目的nand0+nand一样。但是wqx2kutil dump的nand不带每页的16byte校验码，所以跟本项目不通用。 (16个字节虽然是校验码，但是文曲星的固件也会对他们进行读写。 缺了这些16byte，就无法正常模拟) 
 
 ### rom格式
 
@@ -54,7 +54,60 @@ wqx2kutil dump的nand带nand0。 顺序也跟本项目的nand0+nand一样。但�
 
 
 
+## 格式转换
 
+前面说的大部分格式，只要按我前面说的，调整一下顺序，就可以转为本项目的格式了。
 
+wqx2kutil的nand难以转换，因为每512byte缺了16byte的校验区。我不知道怎么从512字节的数据恢复出缺失的16byte，也不知道是否可行。
 
+SAILOR-HB的nc1020修复工具的格式，转换起来比较麻烦，下面是我写的程序:
 
+```
+#include <stdio.h>
+#include <stdlib.h>
+#include <string>
+#include <cassert>
+using namespace std;
+char temp_buff[1024*1024];
+char nor_buff[1024*1024];
+char output_buff[1024*1024];
+string target="36.core";
+string output="36.nor";
+int output_size=512*1024;
+int main(){
+	FILE* file = fopen(target.c_str(), "rb");
+	if(file==0){
+		printf("nor file [%s] not exist!\n",target.c_str());
+		exit(-1);
+	}
+    fseek(file, 0, SEEK_END);
+    int fsize = ftell(file);
+    fseek(file, 0, SEEK_SET);
+    int sz=fread(temp_buff, 1, fsize, file);
+    assert(sz%264==0);
+    int cnt=0;
+    fprintf(stderr,"<<sz=%d>>\n",sz);
+    for(int i=0;i<sz;i++){
+        if(i%264>=7 && i%264<263){
+            nor_buff[cnt++]=temp_buff[i];
+        }
+        //if(cnt>=32768)break;
+    }
+    assert(cnt%256==0);
+    fprintf(stderr,"<<cnt=%d>>\n",cnt);
+    memset(output_buff,0xff,output_size);
+    memcpy(output_buff,nor_buff,32*1024);
+    for(int i=1;i<=3;i++){
+        int off_in=32*1024*i;
+        int off_out=32*1024*i;
+        memcpy(output_buff+off_out, nor_buff+off_in+16*1024,16*1024);
+        memcpy(output_buff+off_out+16*1024, nor_buff+off_in,16*1024);
+    }
+    memcpy(output_buff+0xf*32*1024, nor_buff+4*32*1024,16*1024);
+	FILE* file2 = fopen(output.c_str(), "wb");
+    fwrite(output_buff,1,output_size,file2);
+    fclose(file2);
+    return 0;
+}
+```
+(本质上是把36.core和36.nor一点点拼接到对应位置。 此外在模拟器櫖一需要格式化一次，来重做缺失的用户区数据)
