@@ -62,6 +62,7 @@ int main(int argc, char * argv[]){
 }
 ```
 
+生成的文件：
 ```
 1bbc6ca48c2ea160028e7939667e5f6a  43.nor
 ```
