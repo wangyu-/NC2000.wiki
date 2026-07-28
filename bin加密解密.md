@@ -29,6 +29,8 @@ dd if=input.tmp of=output.bin bs=1 skip=48
 
 另外还有一些其他的加密解密工具，不过经我尝试都有一些问题。 所以最好还是用NC加解密2.0，虽然去文件头麻烦点，但是很稳。
 
+我尝试过的其他加密解密工具：
+
 https://github.com/banxian/GGVPacker  （有一部分bin解密不了）
 
 https://github.com/fwindpeak/wqx_bin_encrypt (具体问题记不清了，好像是解密大的bin内容不正确）
