@@ -1,3 +1,4 @@
+# NC加解密2.0
 ### 解密
 
 如果你下载的bin是加密格式的(大部分bin都是如此)，可以用这个工具解密：[NC加解密2.0](https://github.com/user-attachments/files/21984442/NC.2.0.exe.zip)(MacOS和Linux可以用wine）
@@ -23,4 +24,12 @@ dd if=input.tmp of=output.bin bs=1 skip=48
 ### 加密
 
 此工具也可以加密，按UI自己摸索一下。
+
+# 其他工具
+
+另外还有一些其他的加密解密工具，不过经我尝试都有一些问题。 所以最好还是用NC加解密2.0，虽然去文件头麻烦点，但是很稳。
+
+https://github.com/banxian/GGVPacker  （有一部分bin解密不了）
+
+https://github.com/fwindpeak/wqx_bin_encrypt (具体问题记不清了，好像是解密大的bin内容不正确）
 
