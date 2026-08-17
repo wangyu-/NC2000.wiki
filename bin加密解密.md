@@ -14,6 +14,7 @@ putx gmud.bin
 ```
 nc2000.exe --bindec gmud.bin gmud_dec.bin
 ```
+`gmud_dec.bin`即是解密好的文件。
 
 ## Note
 这个解密功能是从ftplink移植过来的。应该可以解密所有bin，但是我没有拿所有bin逐一测试过。万一遇到解密不了的，请用'NC加解密2.0'。
