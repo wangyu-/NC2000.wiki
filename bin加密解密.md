@@ -14,7 +14,7 @@ putx gmud.bin aaa.bin
 （`put`命令是原封不动下载，`putx`是专门针对加密的bin的“先解密再下载”）
 
 ## 方法2
-如果你只想解密，不想put到wqx，那就用：
+如果你只想解密，不想下载到wqx，那就用：
 ```
 nc2000.exe --bindec gmud.bin gmud_dec.bin
 ```
