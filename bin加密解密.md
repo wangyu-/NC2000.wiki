@@ -6,7 +6,7 @@
 
 `20260817`及以后的版本支持此功能。
 
-## 方法1
+## 解密并下载到wqx
 在模拟器内置命令行使用
 ```
 putx gmud.bin aaa.bin
@@ -15,7 +15,7 @@ putx gmud.bin aaa.bin
 
 （`put`命令是原封不动下载，`putx`是专门针对加密的bin的“先解密再下载”。`putx`只能对bin使用。）
 
-## 方法2
+## 仅解密不下载
 如果你只想解密，不想下载到wqx，那就用：
 ```
 nc2000.exe --bindec gmud.bin gmud_dec.bin
