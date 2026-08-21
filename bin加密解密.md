@@ -11,7 +11,7 @@
 ```
 putx gmud.bin aaa.bin
 ```
-这样就会把本地的gmud.bin先解密, 再下载为文曲星当前目录的aaa.bin。
+这样就会把电脑端的gmud.bin先解密, 再下载为文曲星当前目录的aaa.bin。
 
 （`put`命令是原封不动下载，`putx`是专门针对加密的bin的“先解密再下载”。`putx`只能对bin使用。）
 
