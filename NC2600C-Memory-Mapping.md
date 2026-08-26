@@ -1,6 +1,7 @@
 ```
 the 4000~7FFF and 8000~BFFF:
-[00:4000]----->ram04                         (the address of 4000~7FFF with bank=00, maps to ram04)
+[00:4000]----->ram04                         (the address of 4000~5FFF with bank=00, maps to ram04)
+[00:6000]----->ram04                         (double map as above)
 [00:8000]----->file:0000   (data:60ea 369d)  (the address of 8000~BFFF with bank=00, maps to nor dump file's offset 0000)
 [01:4000]----->file:c000
 [01:8000]----->file:8000
@@ -13,16 +14,18 @@ the 4000~7FFF and 8000~BFFF:
 [09:4000]----->file:4c000
 [0a:4000]----->file:54000  (data: 1f29 0000)
 
+[80:4000]---->ext_ram:4000
+[80:8000]---->ext_ram:0000
 
 the 2000~3FFF:
-*:2000 ----> ram02  (data: 20e3 2420) if ramb=0
-             ramb   (data: 0000 0200) if ramb=1
+*:2000 ----> ram02  (data: 20e3 2420) if RAMB=0
+             ramb   (data: 0000 0200) if RAMB=1
 
 
 the C000~DFFF:
-[*:c000]  if bbs=1 ---->ram04         
-             bbs=0 ---->file:4000
-             bbs=2 ---->file:0000  double map as [00:8000]
+[*:c000]  if bbs=0 ---->file:4000
+             bbs=1 ---->ram04      double map as [00:4000]                
+             bbs=2 ---->file:0000                [00:8000]
              bbs=3 ---->file:2000                [00:a000]
              bbs=4 ---->file:c000                [01:4000]       
              bbs=5 ---->file:e000                [01:6000]  
@@ -41,8 +44,8 @@ the E000~FFFF:
 
 
 the 0000~1FFF:
-[00:0000]----->I/O Ports
-[00:0040]----->ram00:0x40    (by default, but can be changed by the ZB register)
-[00:0080]----->ram00:0x80  
+[*:0000]----->I/O Ports
+[*:0040]----->ram00:0040    (by default, but can be changed by the ZB register)
+[*:0080]----->ram00:0080  
 
 ```
