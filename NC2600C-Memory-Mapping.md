@@ -1,18 +1,18 @@
 ```
 the 4000~7FFF and 8000~BFFF:
-[00:4000]----->ram04                         (the address of 4000~5FFF with bank=00, maps to ram04)
-[00:6000]----->ram04                         (double map as above)
-[00:8000]----->file:0000   (data:60ea 369d)  (the address of 8000~BFFF with bank=00, maps to nor dump file's offset 0000)
-[01:4000]----->file:c000
-[01:8000]----->file:8000
-[02:4000]----->file:14000
-[02:8000]----->file:10000
-[03:4000]----->file:1c000
-[03:8000]----->file:18000
+[00:8000]----->nor:0000   (data:60ea 369d)   (the address of 8000~BFFF with bank=0, maps to nc2600.nor's offset 0000)
+[01:4000]----->nor:c000
+[01:8000]----->nor:8000
+[02:4000]----->nor:14000
+[02:8000]----->nor:10000
+[03:4000]----->nor:1c000
+[03:8000]----->nor:18000
 ...
-[08:4000]----->file:44000
-[09:4000]----->file:4c000
-[0a:4000]----->file:54000  (data: 1f29 0000)
+[08:4000]----->nor:44000
+...
+[09:4000]----->nor:4c000
+...
+[0a:4000]----->nor:54000  (data: 1f29 0000)
 
 [80:4000]---->ext_ram:4000
 [80:8000]---->ext_ram:0000
@@ -23,25 +23,28 @@ the 2000~3FFF:
 
 
 the C000~DFFF:
-[*:c000]  if bbs=0 ---->file:4000
-             bbs=1 ---->ram04      double map as [00:4000]                
-             bbs=2 ---->file:0000                [00:8000]
-             bbs=3 ---->file:2000                [00:a000]
-             bbs=4 ---->file:c000                [01:4000]       
-             bbs=5 ---->file:e000                [01:6000]  
-             bbs=6 ---->file:8000                [01:8000] 
-             bbs=7 ---->file:a000                [01:a000]      
-             bbs=8 ---->file:14000               [02:4000]  (data: 60ea 9ac6)      
-             bbs=9 ---->file:16000               [02:6000] 
-             bbs=a ---->file:10000               [02:8000]
-             bbs=b ---->file:12000               [02:a000]     
-             bbs=c ---->file:1c0000              [03:4000] 
-             bbs=d ---->file:1e0000              [03:6000]
+[*:c000]  if bbs=0 ---->nor:4000
+             bbs=1 ---->ram04     double map as [00:4000]                
+             bbs=2 ---->nor:0000                [00:8000]
+             bbs=3 ---->nor:2000                [00:a000]
+             bbs=4 ---->nor:c000                [01:4000]       
+             bbs=5 ---->nor:e000                [01:6000]  
+             bbs=6 ---->nor:8000                [01:8000] 
+             bbs=7 ---->nor:a000                [01:a000]      
+             bbs=8 ---->nor:14000               [02:4000]  (data: 60ea 9ac6)      
+             bbs=9 ---->nor:16000               [02:6000] 
+             bbs=a ---->nor:10000               [02:8000]
+             bbs=b ---->nor:12000               [02:a000]     
+             bbs=c ---->nor:1c0000              [03:4000] 
+             bbs=d ---->nor:1e0000              [03:6000]
 
 
 the E000~FFFF:
-[*:e000] -----> file:6000  (data: 0000 0000 0000 4ce3)  
+[*:e000] -----> nor:6000  (data: 0000 0000 0000 4ce3)  
 
+the 4000~5FFF and 6000~7FFF with bank=0:
+[00:4000]----->ram04                         
+[00:6000]----->ram04   (it's a double mapping as above)
 
 the 0000~1FFF:
 [*:0000]----->I/O Ports
