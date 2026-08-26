@@ -17,6 +17,12 @@ the 4000~7FFF and 8000~BFFF:
 [80:4000]---->ext_ram:4000
 [80:8000]---->ext_ram:0000
 
+
+the 4000~5FFF and 6000~7FFF if BANK=0:
+[00:4000]----->ram04                         
+[00:6000]----->ram04   (it's a double mapping as above)
+
+
 the 2000~3FFF:
 *:2000 ----> ram02  (data: 20e3 2420) if RAMB=0
              ramb   (data: 0000 0200) if RAMB=1
@@ -47,11 +53,5 @@ the 0000~1FFF:
 [*:0000]----->I/O Ports
 [*:0040]----->ram00:0040    (by default, but can be changed by the ZB register)
 [*:0080]----->ram00:0080  
-
-
-the 4000~5FFF and 6000~7FFF if BANK=0:
-[00:4000]----->ram04                         
-[00:6000]----->ram04   (it's a double mapping as above)
-
 
 ```
