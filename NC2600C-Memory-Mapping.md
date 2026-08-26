@@ -1,6 +1,6 @@
 ```
 the 4000~7FFF and 8000~BFFF:
-[00:8000]----->nor:0000   (data:60ea 369d)   (the address of 8000~BFFF with bank=0, maps to nc2600.nor's offset 0000)
+[00:8000]----->nor:0000   (data:60ea 369d)   (the address of 8000~BFFF with BANK=0, maps to nc2600.nor's offset 0000)
 [01:4000]----->nor:c000
 [01:8000]----->nor:8000
 [02:4000]----->nor:14000
@@ -23,20 +23,20 @@ the 2000~3FFF:
 
 
 the C000~DFFF:
-[*:c000]  if bbs=0 ---->nor:4000
-             bbs=1 ---->ram04     double mapping as [00:4000]                
-             bbs=2 ---->nor:0000                    [00:8000]
-             bbs=3 ---->nor:2000                    [00:a000]
-             bbs=4 ---->nor:c000                    [01:4000]       
-             bbs=5 ---->nor:e000                    [01:6000]  
-             bbs=6 ---->nor:8000                    [01:8000] 
-             bbs=7 ---->nor:a000                    [01:a000]      
-             bbs=8 ---->nor:14000                   [02:4000]  (data: 60ea 9ac6)      
-             bbs=9 ---->nor:16000                   [02:6000] 
-             bbs=a ---->nor:10000                   [02:8000]
-             bbs=b ---->nor:12000                   [02:a000]     
-             bbs=c ---->nor:1c0000                  [03:4000] 
-             bbs=d ---->nor:1e0000                  [03:6000]
+[*:c000]  if BBS=0 ---->nor:4000
+             BBS=1 ---->ram04     double mapping as [00:4000]                
+             BBS=2 ---->nor:0000                    [00:8000]
+             BBS=3 ---->nor:2000                    [00:a000]
+             BBS=4 ---->nor:c000                    [01:4000]       
+             BBS=5 ---->nor:e000                    [01:6000]  
+             BBS=6 ---->nor:8000                    [01:8000] 
+             BBS=7 ---->nor:a000                    [01:a000]      
+             BBS=8 ---->nor:14000                   [02:4000]  (data: 60ea 9ac6)      
+             BBS=9 ---->nor:16000                   [02:6000] 
+             BBS=a ---->nor:10000                   [02:8000]
+             BBS=b ---->nor:12000                   [02:a000]     
+             BBS=c ---->nor:1c0000                  [03:4000] 
+             BBS=d ---->nor:1e0000                  [03:6000]
 
 
 the E000~FFFF:
@@ -49,7 +49,7 @@ the 0000~1FFF:
 [*:0080]----->ram00:0080  
 
 
-the 4000~5FFF and 6000~7FFF with bank=0:
+the 4000~5FFF and 6000~7FFF if BANK=0:
 [00:4000]----->ram04                         
 [00:6000]----->ram04   (it's a double mapping as above)
 
