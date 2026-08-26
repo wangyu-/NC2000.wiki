@@ -20,7 +20,7 @@ the 2000~3FFF:
 
 
 the C000~DFFF:
-[*:c000]   if  bbs=1 ---->ram04         
+[*:c000]  if bbs=1 ---->ram04         
              bbs=0 ---->file:4000
              bbs=2 ---->file:0000  double map as [00:8000]
              bbs=3 ---->file:2000                [00:a000]
