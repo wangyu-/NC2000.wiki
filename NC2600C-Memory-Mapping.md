@@ -24,28 +24,30 @@ the 2000~3FFF:
 
 the C000~DFFF:
 [*:c000]  if bbs=0 ---->nor:4000
-             bbs=1 ---->ram04     double map as [00:4000]                
-             bbs=2 ---->nor:0000                [00:8000]
-             bbs=3 ---->nor:2000                [00:a000]
-             bbs=4 ---->nor:c000                [01:4000]       
-             bbs=5 ---->nor:e000                [01:6000]  
-             bbs=6 ---->nor:8000                [01:8000] 
-             bbs=7 ---->nor:a000                [01:a000]      
-             bbs=8 ---->nor:14000               [02:4000]  (data: 60ea 9ac6)      
-             bbs=9 ---->nor:16000               [02:6000] 
-             bbs=a ---->nor:10000               [02:8000]
-             bbs=b ---->nor:12000               [02:a000]     
-             bbs=c ---->nor:1c0000              [03:4000] 
-             bbs=d ---->nor:1e0000              [03:6000]
+             bbs=1 ---->ram04     double mapping as [00:4000]                
+             bbs=2 ---->nor:0000                    [00:8000]
+             bbs=3 ---->nor:2000                    [00:a000]
+             bbs=4 ---->nor:c000                    [01:4000]       
+             bbs=5 ---->nor:e000                    [01:6000]  
+             bbs=6 ---->nor:8000                    [01:8000] 
+             bbs=7 ---->nor:a000                    [01:a000]      
+             bbs=8 ---->nor:14000                   [02:4000]  (data: 60ea 9ac6)      
+             bbs=9 ---->nor:16000                   [02:6000] 
+             bbs=a ---->nor:10000                   [02:8000]
+             bbs=b ---->nor:12000                   [02:a000]     
+             bbs=c ---->nor:1c0000                  [03:4000] 
+             bbs=d ---->nor:1e0000                  [03:6000]
 
 
 the E000~FFFF:
 [*:e000] -----> nor:6000  (data: 0000 0000 0000 4ce3)  
 
+
 the 0000~1FFF:
 [*:0000]----->I/O Ports
 [*:0040]----->ram00:0040    (by default, but can be changed by the ZB register)
 [*:0080]----->ram00:0080  
+
 
 the 4000~5FFF and 6000~7FFF with bank=0:
 [00:4000]----->ram04                         
