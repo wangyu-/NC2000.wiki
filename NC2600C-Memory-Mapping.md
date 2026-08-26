@@ -42,13 +42,14 @@ the C000~DFFF:
 the E000~FFFF:
 [*:e000] -----> nor:6000  (data: 0000 0000 0000 4ce3)  
 
-the 4000~5FFF and 6000~7FFF with bank=0:
-[00:4000]----->ram04                         
-[00:6000]----->ram04   (it's a double mapping as above)
-
 the 0000~1FFF:
 [*:0000]----->I/O Ports
 [*:0040]----->ram00:0040    (by default, but can be changed by the ZB register)
 [*:0080]----->ram00:0080  
+
+the 4000~5FFF and 6000~7FFF with bank=0:
+[00:4000]----->ram04                         
+[00:6000]----->ram04   (it's a double mapping as above)
+
 
 ```
