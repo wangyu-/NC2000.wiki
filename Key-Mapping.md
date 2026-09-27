@@ -8,7 +8,7 @@ help(求助) char-set-swicther(中英数) input-method(输入法）： [ ] \
 infra-red(红外)：Alt
 
 exit(跳出) ： ESC
-page-up(翻页上) page-donw(翻页下) ： , ?
+page-up(翻页上) page-down(翻页下) ： , ?
 ```
 
 ```
