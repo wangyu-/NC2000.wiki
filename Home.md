@@ -29,3 +29,5 @@ Welcome to the NC2000 wiki!
 [[bin加密解密]]
 
 [[rom格式]]
+
+[[putx命令]]
