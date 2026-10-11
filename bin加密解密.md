@@ -4,14 +4,12 @@
 
 # 用模拟器内置的解密功能
 
-`20260817`及以后的版本支持此功能。
-
 ## 解密并下载
 在模拟器内置命令行使用
 ```
 putx gmud.bin aaa.bin
 ```
-这样就会把电脑端的gmud.bin先解密, 再下载为文曲星当前目录的aaa.bin。
+这样就会把电脑端的gmud.bin先解密, 再下载为文曲星当前目录的aaa.bin。详见[putx命令](https://github.com/wangyu-/NC2000/wiki/putx%E5%91%BD%E4%BB%A4)
 
 ## 仅解密不下载
 如果你只想解密，不想下载到wqx，那就用：
