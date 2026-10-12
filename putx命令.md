@@ -6,14 +6,14 @@ putx命令是专门针对这类文件的命令。putx名字来取自"put eXtend"
 
 在网上能找到的wqx bin文件通常是是加密的, 上传到文曲星前需要解密。 这里不多介绍，详情见[bin加密解密](https://github.com/wangyu-/NC2000/wiki/bin%E5%8A%A0%E5%AF%86%E8%A7%A3%E5%AF%86)
 
-遇到加密的bin,就要用下面命令下载到文曲星。
+遇到加密的bin, 可以用下面的命令解密并下载到文曲星。
 ```
 putx aaa.bin bbb.bin
 ```
 
 ### txt文件
 
-在电脑上用的txt文件是plain txt格式。然而文曲星上的txt通常需要带一个特殊的文件头。 如果你把plain txt下载到wqx，你会发现系统自带的文书浏览无法打开它(或者打开是乱码)，但是某些第三方软件（比如EWayEditor.lav Reader_2_27.lav）可以正常打开。
+电脑上用的txt文件通常是plain txt格式的，然而文曲星上的txt通常需要带一个特殊的文件头。如果你把plain txt下载到wqx，你会发现系统自带的文书浏览无法打开它(或者打开是乱码)，但是某些第三方软件（比如EWayEditor.lav Reader_2_27.lav）可以正常打开。
 
 如果你想让txt文件能被系统自带的文书浏览打开，就用下面命令下载到文曲星。
 ```
