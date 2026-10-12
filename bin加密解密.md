@@ -8,7 +8,7 @@
 ```
 nc2000.exe bin-dec gmud.bin gmud_dec.bin
 ```
-`gmud_dec.bin`即是解密好的文件。
+`gmud.bin`是输入，`gmud_dec.bin`即是解密好的文件。
 
 （此外模拟器还支持“解密+下载”一体的`putx`命令，详见[putx命令](https://github.com/wangyu-/NC2000/wiki/putx%E5%91%BD%E4%BB%A4)）
 ## 注意事项
