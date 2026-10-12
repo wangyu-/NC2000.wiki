@@ -4,21 +4,15 @@
 
 # 用模拟器内置的解密功能
 
-## 解密并下载
-在模拟器内置命令行使用
-```
-putx gmud.bin aaa.bin
-```
-这样就会把电脑端的gmud.bin先解密, 再下载为文曲星当前目录的aaa.bin。详见[putx命令](https://github.com/wangyu-/NC2000/wiki/putx%E5%91%BD%E4%BB%A4)
-
-## 仅解密不下载
-如果你只想解密，不想下载到wqx，那就用：
+最新的模拟器已经内置了解密功能：
 ```
 nc2000.exe bin-dec gmud.bin gmud_dec.bin
 ```
 `gmud_dec.bin`即是解密好的文件。
 
+（此外模拟器还支持“解密+下载”一体的`putx`命令，详见[putx命令](https://github.com/wangyu-/NC2000/wiki/putx%E5%91%BD%E4%BB%A4)）
 ## 注意事项
+
 这个解密功能是从ftplink移植过来的。理论上应该可以解密所有bin，但是我没有拿所有bin逐一测试过。万一遇到解密不正确的，请用'NC加解密2.0'。
 
 代码不检查输入的正确性。 如果你对已经解密的bin再尝试解密，仍然会显示成功，但是内容是错的。 所以必须确定文件是加密格式的bin再用。
@@ -29,7 +23,7 @@ nc2000.exe bin-dec gmud.bin gmud_dec.bin
 
 ### 解密
 
-如果你下载的bin是加密格式的(大部分bin都是如此)，可以用这个工具解密：[NC加解密2.0](https://github.com/user-attachments/files/21984442/NC.2.0.exe.zip)(MacOS和Linux可以用wine）
+如果你下载的bin是加密格式的(大部分bin都是如此)，可以用这个工具解密：[NC加解密2.0](https://github.com/user-attachments/files/21984442/NC.2.0.exe.zip)
 
 在UI上选择：
 ```
@@ -39,7 +33,7 @@ nc2000.exe bin-dec gmud.bin gmud_dec.bin
 
 但是注意这个文件还不能直接传到wqx上，
 
-要手动去掉前48个字节，后缀名改回bin，再传到wqx。
+要手动去掉前48个字节，后缀名改回`.bin`，再传到wqx。
 
 ##### 去掉前48字节的命令
 
