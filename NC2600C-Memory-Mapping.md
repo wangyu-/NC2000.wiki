@@ -51,7 +51,12 @@ the E000~FFFF:
 
 the 0000~1FFF:
 [*:0000]----->I/O Ports
-[*:0040]----->ram00:0040    (by default, but can be changed by the ZB register)
+[*:0040] if ZB=0   ----->ram00:0040
+            ZB=1~3 ----->ram00:0000
+            ZB=4   ----->ram00:0200
+            ZB=5   ----->ram00:0240
+            ZB=6   ----->ram00:0280
+            ZB=7   ----->ram00:02C0
 [*:0080]----->ram00:0080  
 
 ```
