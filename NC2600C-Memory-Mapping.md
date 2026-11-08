@@ -1,6 +1,6 @@
 ```
 the 4000~7FFF and 8000~BFFF:
-[00:8000]----->nor:0000   (data:60ea 369d)   (the address of 8000~BFFF with BANK=0, maps to nc2600.nor's offset 0000)
+[00:8000]----->nor:0000   (data:60ea 369d)   (the address of 8000~BFFF with BS=0, maps to nc2600.nor's offset 0000)
 [01:4000]----->nor:c000
 [01:8000]----->nor:8000
 [02:4000]----->nor:14000
@@ -50,7 +50,7 @@ the E000~FFFF:
 
 
 the 0000~1FFF:
-[*:0000]----->I/O Ports
+[*:0000]----->I/O Ports:00
 [*:0040] if ZB=0   ----->ram00:0040
             ZB=1~3 ----->ram00:0000
             ZB=4   ----->ram00:0200
@@ -59,4 +59,11 @@ the 0000~1FFF:
             ZB=7   ----->ram00:02C0
 [*:0080]----->ram00:0080  
 
+```
+
+```
+BS   is bit0~7 of I/O Port 00
+BBS  is bit0~3 of I/O Port 0a
+RAMB is bit2   of I/O Port 0d
+ZB   is bit0-2 of I/O Port 0f
 ```
