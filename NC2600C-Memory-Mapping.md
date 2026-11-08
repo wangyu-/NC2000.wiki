@@ -18,7 +18,7 @@ the 4000~7FFF and 8000~BFFF:
 [80:8000]---->ext_ram:0000
 
 
-the 4000~5FFF and 6000~7FFF if BANK=0:
+the 4000~5FFF and 6000~7FFF if BS=0:
 [00:4000]----->ram04                         
 [00:6000]----->ram04   (it's a double mapping as above)
 
