@@ -59,9 +59,8 @@ the 0000~1FFF:
             ZB=7   ----->ram00:02C0
 [*:0080]----->ram00:0080  
 
-```
 
-```
+
 BS   is bit0~7 of I/O Port 00
 BBS  is bit0~3 of I/O Port 0a
 RAMB is bit2   of I/O Port 0d
