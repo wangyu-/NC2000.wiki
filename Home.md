@@ -32,4 +32,4 @@ Welcome to the NC2000 wiki!
 
 [[putx命令]]
 
-[[如何把wqxfixer的rom转成模拟器的]]
+[[wqxfixer备份转为模拟器rom]]
