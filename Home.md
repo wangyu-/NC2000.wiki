@@ -31,3 +31,5 @@ Welcome to the NC2000 wiki!
 [[rom格式]]
 
 [[putx命令]]
+
+[[如何把wqxfixer的rom转成模拟器的]]
