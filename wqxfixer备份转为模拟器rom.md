@@ -1,0 +1,42 @@
+### 本文简介
+
+用本文的方法你可以把任何wqxfixer的nc2000/nc2600 dump转为模拟器rom.
+
+本文以nc2000a的wqxfixer dump为例，
+假设你下载了NC2000A_NOR+NAND.rar，解压得到了2个文件：
+* NC2000A_v33.nor
+* NC2000A_v32.nand
+
+假设你要把模拟器rom命名为nc2000a，那你需要准备的是`nc2000a.nor` `nc2000a.nand0`、`nc2000a.nand0`
+
+### 准备nand0
+
+你只要从相近的机型拷贝一份就行了。 nc2000a和nc2000c/nc2000tw是通用的。找一个`nc2000.nand0`或`nc2000tw.nand0`拷贝成`nc2000a.nand0`就可以了。
+
+#### 可选：自己创建一个nand0
+
+这个文件其实只有offset=528(0x210)开始的10个字节是有用的，其他全为FF。nc2000的是`ggv nc2000`, nc2600/nc2010要求的是`ggv nc2010`。找一个16进制编辑器打开看一下就知道了，一看就懂。
+
+### 准备nand
+
+wqxfixer的nand跟模拟器完全兼容。只要把文件重命名成`nc2000a.nand`就可以了
+
+### 准备nor
+
+wqxfixer的`.nor`文件需要转换一下才能用。 转换方法是：你用任何方法把文件的第一个16kb的前8k和后8k调换一下就可以了。然后把这个文件命名为`nc2000a.nand0`
+
+### 加载新rom
+
+把`nc2000a.nor` `nc2000a.nand0` `nc2000a.nand` 拷贝到一个文件夹比如`newroms`。
+
+第一次运行:
+```
+nc2000.exe --nc2000 --nor-read 2 newroms/nc2000a
+```
+
+注意这个时候你的nc2000a.nor还不是标准格式，所以要加`--nor-read 2`。你只需要在模拟器里运行`save_flash`命令保存一下，你的nc2000a.nor就是标准格式了。
+
+只要保存了一次，后面每次运行：
+```
+nc2000.exe --nc2000 newroms/nc2000a
+```
