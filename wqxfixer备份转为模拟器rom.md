@@ -37,6 +37,7 @@ nc2000.exe --nc2000 --nor-read 2 newroms/nc2000a
 nc2000.exe --nc2000 newroms/nc2000a
 ```
 
+另外，rom需要格式化一次文件系统才能正常。 可以在第一次运行save_flash之前格式化，也可以后面再格式化，没有严格顺序要求。
 
 ### 可选步骤
 
