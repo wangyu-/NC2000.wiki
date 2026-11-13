@@ -1,4 +1,4 @@
-Welcome to the NC2000 wiki!
+Welcome to the NC2000/1020Emu wiki!
 
 [[Key Mapping]]
 
