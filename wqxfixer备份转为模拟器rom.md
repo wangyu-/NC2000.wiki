@@ -64,4 +64,4 @@ nc2000.exe --nc2000 newroms/nc2000a
 3. 给模拟器刷机
 4. 刷机完成后，用`save_flash`命令保存
 
-这样你就得到了一个新rom。
+这样保存后的新rom就完整包含了wqxfixer备份的内容。
