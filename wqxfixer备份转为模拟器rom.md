@@ -1,6 +1,6 @@
 ### 本文简介
 
-用本文的方法你可以把任何wqxfixer的nc2000/nc2600 dump转为模拟器rom.
+用本文的方法你可以把任何wqxfixer的nc2000系列的dump转为模拟器rom.
 
 本文以nc2000a的wqxfixer dump为例，
 假设你下载了NC2000A_NOR+NAND.rar，解压得到了2个文件：
