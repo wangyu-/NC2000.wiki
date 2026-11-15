@@ -68,13 +68,13 @@ wqx2kutil dump的nand带nand0。 顺序也跟本项目的nand0+nand一样。但�
 其中来自真机dump的rom(nor/nand/rom)有转换价值。 ggv模拟器的rom没有转换价值，因为官方模拟器rom有hack，跟真机不一样，在真机(包括模拟真机的模拟器)上反而运行不正常。
 
 ## nor格式
-大部分nor格式，只要按我前面说的区别，调整一下顺序，就可以转为本项目的格式了。
+大部分nor格式，只要按我前面说的区别，调整一下顺序，就可以转为本项目的格式了。比如wqxfixer格式，参考:[这里](https://github.com/wangyu-/NC2000/wiki/wqxfixer%E5%A4%87%E4%BB%BD%E8%BD%AC%E4%B8%BA%E6%A8%A1%E6%8B%9F%E5%99%A8rom)
 
 SAILOR-HB的nc1020修复工具的格式，转换起来比较麻烦，可以参考我写的[转换程序](https://github.com/wangyu-/NC2000/wiki/nc1020%E4%BF%AE%E5%A4%8D%E5%B7%A5%E5%85%B7nor%E6%A0%BC%E5%BC%8F%E8%BD%AC%E6%8D%A2) 
 
 ## nand格式
 
-大部分不用转换，区别只是有没有`.nand0`。 用本项目的`.nand0`+其它项目的`.nand`，只要型号正确，可以直接用。
+大部分不用转换，区别只是有没有`.nand0`。 用本项目的`.nand0`+其它项目的`.nand`，只要型号正确，可以直接用。参考:[这里](https://github.com/wangyu-/NC2000/wiki/wqxfixer%E5%A4%87%E4%BB%BD%E8%BD%AC%E4%B8%BA%E6%A8%A1%E6%8B%9F%E5%99%A8rom)
 
 wqx2kutil的nand难以转换，因为每512byte缺了16byte的校验区。我不知道怎么从512字节的数据恢复出缺失的16byte，也不知道是否可行。
 
