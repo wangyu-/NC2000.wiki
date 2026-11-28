@@ -11,11 +11,10 @@ On Linux you need to install `cmake` and `SDL2`with apt or yum. (make sure insta
 
 
 # Compile
-
 ```
 git clone https://github.com/wangyu-/NC2000.git
 cd NC2000
-git clone https://github.com/wangyu-/wqxdsp.git dsp      # only for historical version, not needed any more for latest version
+git clone https://github.com/wangyu-/wqxdsp.git dsp   # not needed any more for latest version
 cmake .
 make
 ```
