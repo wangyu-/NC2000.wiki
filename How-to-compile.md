@@ -14,7 +14,7 @@ On Linux you need to install `cmake` and `SDL2`with apt or yum. (make sure insta
 ```
 git clone https://github.com/wangyu-/NC2000.git
 cd NC2000
-git clone https://github.com/wangyu-/wqxdsp.git dsp   # not needed any more for latest version
+git clone https://github.com/wangyu-/wqxdsp.git dsp   # newer version doesn't need this step any more
 cmake .
 make
 ```
