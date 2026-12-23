@@ -1,5 +1,7 @@
 Welcome to the NC2000/1020Emu wiki!
 
+### English Articles
+
 [[Key Mapping]]
 
 [[NC2600C Memory Mapping]]
@@ -9,6 +11,8 @@ Welcome to the NC2000/1020Emu wiki!
 [[How to compile]]
 
 [[Screenshots]]
+
+### 模拟器文档
 
 [[概述]]
 
@@ -24,15 +28,20 @@ Welcome to the NC2000/1020Emu wiki!
 
 [[红外/串口通信]]
 
-[[相关项目]]
-
 [[bin加密解密]]
-
-[[rom格式]]
 
 [[putx命令]]
 
+### ROM格式
+
+[[rom格式]]
+
 [[wqxfixer备份转为模拟器rom]]
+
+### 相关项目
+
+[[相关项目]]
 
 ### 文曲星软件
 [NC1020/2000/2600软件搜集](https://github.com/wangyu-/WQX-NC-Software)
+
