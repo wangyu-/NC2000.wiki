@@ -33,3 +33,6 @@ Welcome to the NC2000/1020Emu wiki!
 [[putx命令]]
 
 [[wqxfixer备份转为模拟器rom]]
+
+### 文曲星软件：
+[NC1020/2000/2600软件搜集](https://github.com/wangyu-/WQX-NC-Software)
